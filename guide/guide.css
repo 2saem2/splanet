@@ -73,5 +73,5 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;max-width:1240px}
 @media (max-width:640px){.posts a{grid-template-columns:1fr auto}.thumb{grid-column:1/-1;grid-row:auto;margin-bottom:8px}.posts h2,.posts p,.meta{grid-column:1}.arrow{grid-column:2;grid-row:2/span 3}}
 .photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:36px 0 8px}.photos figure{margin:0}.photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}.photos figcaption{font-size:13px;color:var(--mute);margin-top:6px}
 @media (max-width:560px){.photos{grid-template-columns:1fr}}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0 8px}.cards img{width:100%;height:auto;border-radius:12px;display:block;box-shadow:0 6px 18px rgba(58,47,39,.12)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:24px 0 8px}.cards a{display:block}.cards img{width:100%;height:auto;border-radius:10px;display:block;box-shadow:0 4px 12px rgba(58,47,39,.12);transition:transform .2s}.cards a:hover img{transform:translateY(-3px)}@media (max-width:560px){.cards{grid-template-columns:1fr 1fr}}
 html[lang=zh-TW] body{font-family:"Noto Sans TC","Outfit",system-ui,sans-serif}
