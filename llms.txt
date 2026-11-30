@@ -10,7 +10,8 @@
 - Group health check-ups for international students and organizations in Songdo International City.
 
 ## Main
-- [Home](https://koreaunniecare.com/): services, how it works, contact
+- [Home (Japanese)](https://koreaunniecare.com/): services, how it works, contact
+- [Home (English)](https://koreaunniecare.com/en.html): services in English
 - [Guide board](https://koreaunniecare.com/guide/): practical guides for foreigners
 
 ## Guides

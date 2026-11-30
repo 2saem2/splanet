@@ -21,7 +21,7 @@ document.addEventListener('click',function(e){
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="google-site-verification" content="S4rkDUQVupfd7y7957RV-JVQOYKB4uTUDkdZzlGA6Fs" />
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>한국언니 KOREA UNNIE by S PLANET · Beauty, Wellness &amp; Travel in Korea</title>
+<title>韓国の皮膚科・健康診断・旅行を日本語でサポート | KOREA UNNIE by S PLANET</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="KOREA UNNIE by S PLANET">
 <meta property="og:url" content="https://koreaunniecare.com/">
@@ -33,7 +33,11 @@ document.addEventListener('click',function(e){
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://koreaunniecare.com/og.png">
 <link rel="canonical" href="https://koreaunniecare.com/">
-<meta name="description" content="S PLANET — Government-registered foreign patient attraction agency and general travel agency in Songdo, Incheon, Korea.">
+<link rel="alternate" hreflang="ja" href="https://koreaunniecare.com/">
+<link rel="alternate" hreflang="en" href="https://koreaunniecare.com/en.html">
+<link rel="alternate" hreflang="x-default" href="https://koreaunniecare.com/">
+
+<meta name="description" content="韓国政府登録の外国人患者誘致業・総合旅行業 S PLANET（仁川・松島）。ソウル・釜山の皮膚科、健康診断、眼科の予約からホテル・観光まで日本語でサポートします。ご相談は無料、LINEで受付中。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Outfit:wght@300;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@800&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
@@ -351,6 +355,7 @@ wd.addEventListener('click',e=>{if(e.target===wd)wd.close()});
 let cur='ja';
 function render(lang){
   cur=lang;document.documentElement.lang=lang;
+  {const CH={ja:'https://line.me/ti/p/4u-yy_xmLA',en:'https://wa.me/821073598277',ko:'https://ig.me/m/korea_unnie_'};document.querySelectorAll('.plink,[data-i=navCta],[data-i=cta1],a.fab:not(.fab2)').forEach(a=>{a.href=CH[lang]||CH.ja;if(a.classList.contains('plink'))a.setAttribute('aria-label',lang==='en'?'WhatsApp':lang==='ko'?'Instagram DM':'LINE')})}
   document.querySelectorAll('[data-i]').forEach(el=>{const v=S[lang][el.dataset.i];if(v!=null)el.innerHTML=v});
   document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===lang));
   const t=T[lang];
