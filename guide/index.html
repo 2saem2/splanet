@@ -49,11 +49,39 @@ if(ch){gtag('event','contact_click',{channel:ch});gtag('event','conversion',{'se
       <button type="button" data-f="all" aria-pressed="false" data-t="all">すべて</button>
       <button type="button" data-f="ja" aria-pressed="true">日本語</button>
       <button type="button" data-f="en" aria-pressed="false">English</button>
+      <button type="button" data-f="zh-TW" aria-pressed="false">繁中</button>
       <button type="button" data-f="ko" aria-pressed="false">한국어</button>
     </div>
 
     <ul class="posts" id="posts">
       <!-- 새 글은 맨 위에 추가: data-lang = ja / en / ko -->
+      <li data-lang="en">
+        <a href="/guide/en-han-river-yacht-charter-seoul.html">
+          <img class="thumb" src="/guide/img/en-han-river-yacht-charter-seoul.jpg?v=3" alt="" loading="lazy" width="1200" height="630">
+          <div class="meta"><span class="tag">English</span><span>Han River yacht</span><time datetime="2026-11-30">2026.11.30</time></div>
+          <h2>Private Han River Yacht Charter in Seoul: Parties, Group Trips and Proposals</h2>
+          <p>Group sizes up to about 50, what to check before booking, and booking in English.</p>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li data-lang="ja">
+        <a href="/guide/ja-hangang-yacht-charter.html">
+          <img class="thumb" src="/guide/img/ja-hangang-yacht-charter.jpg?v=3" alt="" loading="lazy" width="1200" height="630">
+          <div class="meta"><span class="tag">日本語</span><span>漢江ヨット</span><time datetime="2026-11-30">2026.11.30</time></div>
+          <h2>ソウル・漢江のヨット貸切｜パーティー・家族旅行・プロポーズに</h2>
+          <p>最大50名ほどまでの人数、予約前に確認したいこと、日本語での予約方法。</p>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li data-lang="zh-TW">
+        <a href="/guide/zh-han-river-yacht-charter.html">
+          <img class="thumb" src="/guide/img/zh-han-river-yacht-charter.jpg?v=3" alt="" loading="lazy" width="1200" height="630">
+          <div class="meta"><span class="tag">繁中</span><span>漢江遊艇</span><time datetime="2026-11-30">2026.11.30</time></div>
+          <h2>首爾漢江包船遊艇｜聚會、家庭旅行、求婚都適合</h2>
+          <p>最多約50人的團體、預約前確認重點，用中文預約。</p>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
       <li data-lang="ja">
         <a href="/guide/ja-rejuran-korea.html">
           <img class="thumb" src="/guide/img/ja-rejuran-korea.jpg?v=3" alt="" loading="lazy" width="1200" height="630">
@@ -271,6 +299,7 @@ if(ch){gtag('event','contact_click',{channel:ch});gtag('event','conversion',{'se
 const T={
  ja:{nav:'ガイド',cta:'ご相談はこちら',h1:'韓国ガイド',lead:'韓国でクリニック・健康診断・旅行を利用するときに役立つ情報をまとめています。',all:'すべて',empty:'この言語の記事は準備中です。',href:'https://line.me/ti/p/4u-yy_xmLA'},
  en:{nav:'Guide',cta:'Contact us',h1:'Korea Guide',lead:'Practical guides for using clinics, health check-ups and travel services in Korea.',all:'All',empty:'Articles in this language are coming soon.',href:'https://wa.me/821073598277'},
+ 'zh-TW':{nav:'指南',cta:'諮詢預約',h1:'韓國指南',lead:'整理了在韓國看診、健檢與旅行的實用資訊。',all:'全部',empty:'此語言的文章準備中。',href:'https://line.me/ti/p/4u-yy_xmLA'},
  ko:{nav:'가이드',cta:'상담 문의',h1:'한국 가이드',lead:'한국에서 병원, 건강검진, 여행을 이용할 때 도움이 되는 정보를 모았어요.',all:'전체',empty:'이 언어로 된 글은 준비 중이에요.',href:'https://ig.me/m/korea_unnie_'}
 };
 const items=[...document.querySelectorAll('#posts li')],empty=document.getElementById('empty');
@@ -283,7 +312,7 @@ function show(f){
 }
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{show(b.dataset.f);if(b.dataset.f!=='all'){try{localStorage.setItem('sp-lang2',b.dataset.f)}catch(e){}}}));
 let s='ja';try{s=localStorage.getItem('sp-lang2')||'ja'}catch(e){}
-if(['#ja','#en','#ko'].includes(location.hash))s=location.hash.slice(1);
+if(['#ja','#en','#ko'].includes(location.hash))s=location.hash.slice(1);if(location.hash==='#zh')s='zh-TW';
 show(s);
 }
 </script>
